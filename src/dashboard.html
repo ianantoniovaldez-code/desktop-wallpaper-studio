@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desktop Wallpaper Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">✦</span><span>WALLPAPER<br><b>STUDIO</b></span></div>
+    <div class="nav-label">LIBRARY</div>
+    <button class="nav active">▦ &nbsp; My wallpapers</button>
+    <div class="sidebar-bottom">
+      <div class="status-dot"></div>
+      <div><b>Windows 11</b><small>Desktop mode</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div><div class="eyebrow">YOUR DESKTOP, REIMAGINED</div><h1>My wallpapers</h1><p class="sub">Choose a moving background for your desktop.</p></div>
+      <button id="importBtn" class="primary">＋ &nbsp; Import wallpapers</button>
+    </header>
+
+    <section class="toolbar">
+      <div class="count"><span id="wallpaperCount">0</span> wallpapers</div>
+      <div class="formats"><span>SUPPORTED FORMATS</span><b>MP4</b><b>WEBM</b><b>GIF</b><b>PNG</b><b>JPG</b></div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="empty">
+        <div class="empty-icon">▧</div>
+        <h2>Your library is waiting</h2>
+        <p>Import a video or animated image to get started.</p>
+        <button id="emptyImportBtn" class="secondary">Import your first wallpaper</button>
+      </div>
+    </section>
+
+    <footer>
+      <span><i class="status-dot"></i> Wallpaper service ready</span>
+      <button id="stopBtn" class="text-button">Stop desktop wallpaper</button>
+    </footer>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

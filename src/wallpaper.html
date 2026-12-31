@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
+#wallpaper{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const params = new URLSearchParams(location.search);
+const source = params.get("src");
+const kind = params.get("kind");
+const media = document.createElement(kind === "video" ? "video" : "img");
+media.id = "wallpaper";
+media.src = source;
+if (kind === "video") {
+  media.autoplay = true;
+  media.loop = true;
+  media.muted = true;
+  media.playsInline = true;
+}
+document.getElementById("root").appendChild(media);
+</script>
+</body>
+</html>

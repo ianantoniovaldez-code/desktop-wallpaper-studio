@@ -1,0 +1,13 @@
+{
+  "name": "desktop-wallpaper-studio",
+  "version": "0.1.0",
+  "description": "A Windows 11 animated desktop wallpaper starter app",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^38.0.0"
+  }
+}
